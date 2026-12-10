@@ -1,0 +1,50 @@
+.springSummerLine
+{border: none;
+height: 100px;
+background-color: darkgreen;}
+.thickText
+{font-size: 50px;
+}
+li{
+    list-style-type: none;
+    border-right-color: #bbb;
+    border-right-width: 1px;
+    border-right-style: solid;
+}
+li a{
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(237, 241, 237);
+}
+li a:hover{
+    background-color: #0a3d05;
+}
+.border{
+    border-style: solid;
+    border-width: 20px;
+    border-color: black;
+}
+.BgGreen
+{
+    background-color: #7fc554;
+}
+.leafImg1
+{width: 450px;
+    height: auto;
+}
+.thickHeader
+{font-size: 100px
+}
+.thickProcessText
+{font-size: 25px}
+.BgWhite
+{background-color: white}
+.snowSize
+{width: 600px;
+height: auto;}
+.granvilleImgPadded
+{padding-top: 60px;}
+.innovatorText
+{font-size: 20px;}
